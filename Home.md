@@ -1,12 +1,12 @@
 Welcome to visit my WIKI.
 - Front-end Dev
-  - AngularJS
+  - [AngularJS](wiki/AngularJS)
   - [NodeJS](wiki/NodeJs)
 - Programming Languages
-  - Python
-  - Racket
-  - Objective-C
-  - C
+  - [Python](wiki/Python)
+  - [Racket](wiki/Racket)
+  - [Objective-C](wiki/Objective-C)
+  - [C](wiki/C)
 - Others
   - MongoDB
   - Nginx
