@@ -1,7 +1,7 @@
 Welcome to visit my WIKI.
 - Front-end Dev
   - AngularJS
-  - [NodeJS](NodeJs)
+  - [NodeJS](wiki/NodeJs)
 - Programming Languages
   - Python
   - Racket
