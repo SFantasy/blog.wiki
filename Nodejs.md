@@ -1,6 +1,7 @@
 Table of contents
 - [Core Concepts](#core-concepts)
 - [Core API](#core-api)
+- [Resources](#resources)
 
 ## Core Concepts
 ### Single thread
@@ -18,3 +19,7 @@ Table of contents
 ### Connect
 ### Express
 ### Koa
+## Resources
+* [nodejs.org](http://nodejs.org)
+* [npmjs.org](http://npmjs.org)
+* [NodeJS Docs](http://nodejs.org/api/index.html)
