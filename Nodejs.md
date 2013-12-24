@@ -1,7 +1,7 @@
 Table of contents
-- [Core Concepts](#core-concepts)
-- [Core API](#core-api)
-- [Resources](#resources)
+- [Core Concepts](./NodeJS#core-concepts)
+- [Core API](./NodeJS#core-api)
+- [Resources](./NodeJS#resources)
 
 ## Core Concepts
 ### Single thread
