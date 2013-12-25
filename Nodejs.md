@@ -4,7 +4,6 @@ Table of contents
 - [Resources](./NodeJS#resources)
 
 ## Core Concepts
-### Single thread
 ### Event loop
 ### Asynchronous I/O
 ## Core API
