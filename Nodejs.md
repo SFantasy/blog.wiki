@@ -4,8 +4,13 @@ Table of contents
 - [Resources](./NodeJS#resources)
 
 ## Core Concepts
-### Event loop
-### Asynchronous I/O
+### 单线程
+
+所谓的「单线程」，只是JavaScript是单线程的，而对于Node而言，实际上内部是有线程池的。
+
+### Event Loop
+### 异步I/O
+
 ## Core API
 ### http
 ### net
