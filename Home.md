@@ -5,6 +5,8 @@ Welcome to visit my WIKI.
   - [GruntJS](wiki/GruntJS)
 - Programming Languages
   - [JavaScript](wiki/JavaScript)
+    - [ECMAScript 5](wiki/ECMAScript5)
+    - [ECMAScript 6](wiki/ECMAScript6)
     - [CoffeeScript](wiki/CoffeeScript)
   - [CSS](wiki/CSS)
     - [Sass](wiki/Sass)
