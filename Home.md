@@ -4,10 +4,11 @@ Welcome to visit my WIKI.
   - [NodeJS](wiki/NodeJS)
   - [GruntJS](wiki/GruntJS)
 - Programming Languages
+  - [JavaScript](wiki/JavaScript)
   - [Python](wiki/Python)
   - [Racket](wiki/Racket)
   - [Objective-C](wiki/Objective-C)
-  - [C](wiki/C)
+  - C
 - Others
   - MongoDB
   - Nginx
