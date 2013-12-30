@@ -12,6 +12,7 @@ Table of contents
 ### 异步I/O
 
 ## Core API
+### Events
 ### http
 ### net
 ### fs
