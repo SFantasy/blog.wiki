@@ -6,9 +6,10 @@ Table of contents
 ## Core Concepts
 ### 单线程
 
-所谓的「单线程」，只是JavaScript是单线程的，而对于Node而言，实际上内部是有线程池的。
+所谓的「单线程」，只是JavaScript是单线程的，而对于Node而言，实际上内部是使用线程池实现的：*nix下使用libev，windows下使用的是IOCP。
 
 ### Event Loop
+
 ### 异步I/O
 
 ## Core API
