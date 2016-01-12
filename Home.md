@@ -1,1 +1,1 @@
-- [2016](2016.md)
+Welcome to SFantasy's wiki
